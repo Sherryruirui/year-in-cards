@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Keep the shipped runtime byte-identical to the 2.10.1 offline package.
+app/** -text
+*.png binary
+*.jpg binary
